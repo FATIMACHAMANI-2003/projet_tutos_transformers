@@ -1,0 +1,7 @@
+Train_deskewed/
+Train_preprocessed/
+*.pth
+*.csv
+venv/
+.venv/
+*.pdf
